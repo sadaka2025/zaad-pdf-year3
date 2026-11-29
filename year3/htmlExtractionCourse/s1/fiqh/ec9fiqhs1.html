@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس التاسع مادة الفقه</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/fiqh/ec9fiqhs1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس التاسع مادة الفقه</h1>
+<p id="sent2">اعوذ بالله من الشيطان الرجيم. بسم الله الرحمن الرحيم. وصلى الله على سيدنا محمد وعلى اله الطيبين الطاهرين. ورضي الله عن اصحابه والتابعين لهم باحسان الى يوم الدين. وارضى عنا معهم برحمتك يا ارحم الراحمين. اللهم امين. اللهم لا علم الا ما علمتنا. فعلمنا وفقهنا واستعملنا في دينك يا رب العالمين. هذه المحاضرة التاسعة او الدرس التاسع وهو في احكام المسح على الخفين. ومن اهداف هذا الدرس ان نتعرف الى المراد بالخف. والاحكام المتعلقة بمسحه. وكذلك ان نميز بين صفة المسح في التيمم وصفة المسح على الخفين. وقد سبق معنا في الدرس الماضي درس التيمم ان الاصل في الطهارة ان تكون بالماء وذلك لما جعله الله تعالى من خصوصية وبركة للماء بحيث ينبغي ان يتناولها. الانسان وتناله. لكن قد يعرض للمسلم من مشقة وعسر فلاجل ذلك شرع الله له تخفيفا عليه ومراعاة لحاله. على الخف. ولذلك فاننا سنتناول في هذا الدرس احكام المسح على الخفين واسبابه. وفي ذلك يقول الامام ابن ابي زيد القيرواني رحمه الله تعالى باب في المسح على الخفين. وله ان يمسحها على الخفين في الحضر والسفر ما لم ينزعهما. وذلك اذا ادخلا فيهما رجليه بعد ان غسلهما في وضوء تحل به الصلاة. فهذا الذي اذا احدث وتوضأ مسح عليهما. والا فلا. وصفة المسح ان يجعل يده اليمنى من فوق الخف من طرف الاصابع. ويده اليسرى من تحت ذلك. ثم يذهب بيده الى حد الكعبين. وكذلك يفعل بيسرى ويجعل يده اليسرى من فوقها. واليمنى من اسفلها. ولا يمسح على طين في اسفل خفه او روث دابة حتى يزيله بمسح او غسل. وقيل يبدأ في مسح اسفله من الكعبين. الى اطراف الاصابيع لان لا يصل الى عقب خفه شيء من رطوبة ما مسح من خفيه من القشب. وان كان في اسفله طين. فلا يمسح عليه حتى يزيله. شرح غريب المفردات. قوله الخف اي ما يلبس في الرجل ويكون مصنوعا من الجلد. قوله القشب اي المستقذر من الاشياء النجسة. يقوم المسح في التيمم مقام غسل الاعضاء. وفي المسح على الخفين مقام الرجلين على جهة الخصوص في الوضوء. وحكمه وصفته كالاتي. اولا حكمه رخص الشرع الحنيف للمتوضئ في الحضر والسفر المباح. لا في سفر معصية لان رخص الله لا تؤتى لعاصي ان يمسح على الخف وذلك لفعله عليه افضل الصلاة والسلام. اذا امكن تتابع المشي في ذلك الخف. وكان ذلك الخف جلدا طاهرا ساترا مخروزا ملبوسا على طهارة مائية كاملة بلا ترفه. او عصيان بلبسه. وعليه فالجوارب الرقيقة التي في زماننا هذا. كما يفعله بعض الناس المسح عليها موجب لبطلان الصلاة لعدم تمام ركن من اركان الوضوء. وتبقى الطهارة ما دام يلبس هذين الخفين. فان نزعهما بطل المسح بلا خلاف بين الفقهاء. وتلزمه المبادرة لغسل رجليه. وفي احكام المسح على الخف قال ابن ابي زيد رحمه الله وله ان يمسح على الخفين في الحضر والسفر الى قوله اذا احدثا وتوضأ. مسح عليهما والا فلا. ثانيا صفة المسح على الخفين. صفة المسح المستحبة. هي ان يجعل يده اليمنى على رجله اليمنى من فوق الخف جهة الاصابع. ويده اليسرى من تحت الاصابع ويمر بيديه الى الكعبين. ويفعل باليسرى مثل ذلك. ويجب غسل طين او روث اسفل الخف قبل المسح عليه. وفي ذلك قول ابن ابي زيد القيرواني رحمه الله. وصفة المسح ان يجعل يده اليمنى من فوق الى قوله فلا يمسح عليه حتى يزيله. ومن مقاصد تشريع التيمم والمسح على الخفين. التيسير ورفع الحرج. عن العباد وتكليفهم بما في طاقتهم ووسعهم. وفي ذلك مظهر من مظاهر تيسير الشريعة الاسلامية اتباعها. ورحمة الله سبحانه وتعالى. بعباده هذا وصلى الله على سيدنا محمد وعلى اله وسلم.</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>

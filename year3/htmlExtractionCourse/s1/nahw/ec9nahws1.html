@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس التاسع مادة النحو</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/nahw/ec9nahws1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس التاسع مادة النحو</h1>
+<p id="sent2">بسم الله الرحمن الرحيم. الحمد لله رب العالمين. وافضل الصلاة واتم التسليم. على سيدنا محمد الصادق الوعد الامين. المبعوث رحمة للعالمين وعلى اله حق قدره ومقداره العظيم. اللهم لا سهل الا ما جعلته سهلا. وانت تجعل الحزن اذا شئت سهلا سهلا. وصل اللهم على سيدنا محمد وعلى اله وصحبه وسلم. يقول المصنف بن اج الروم رحمة الله تعالى عليه في كتابه المشهور بالاج الرومية يقول باب التوكيد. باب التوكيد فباب خبر لمبتدأ محذوف تقديره هذا هذا باب التوكيد وهو مضاف والتوكيد كلمة او لفظة التوكيد مضاف اليه مجرور وعلامة جره الكسرة الظاهرة على اخره. باب التوكيد. قال ابن الروم رحمه الله التوكيد تابع للمؤكد. تكرم علينا سيدنا الشيخ استاذنا عبد السميع ان تقرأ لنا ما قاله ابن الروم رحمة الله تعالى عليه في باب التوكيد. بارك الله فيكم وفيك بارك الله يا سيدي. بسم الله الرحمن الرحيم. وصلى الله وسلم على سيدنا محمد وعلى اله وصحبه اجمعين. يقول المصنف رحمه الله ونفعنا الله بعلومه وعلوم شيخنا وبكم وبعلمكم وادبكم يا مولانا. قال باب التوكيد. التوكيد تابع للمؤكد في رفعه ونصبه وخفضه وتعريفه. هذا هو التوكيد. والتوكيد ايها الاخوة الطلاب هو من قسم يعد من قسم التوابع. فهو يتبع التوكيد يتبع مؤكده نعم التوكيد يتبع المؤكد. يعني كيف يتبعه في حالاته جميعا؟ فان كان المؤكد مرفوعا يكون التوكيد مرفوعا. وان كان منصوبا المؤكد يكون التوكيد ايضا منصوبا. وان كان المؤكد مجرورا او مخفوضا كذلك المؤكد مخفوضا. وان كان ايضا المؤكد يعني معرفا فيكون المؤكد نعم. يكون المؤكد كذلك كذلك لذلك خلينا نقرأ شرح محمد محيي الدين عبدالحميد. نعم. يقول رحمة الله تعالى عليه التوكيد وانواعه وحكمه يعني يأخذ حكمه من حيث والنصب والخفض والتعريف. نعم. يقول الشارح رحمه الله التوكيد ويقال التأكيد ويقال التوكيد. يعني كلمتان مترادفتان نفس الشيء. سواء قلت توكيد او تأكيد. نفس الشيء لذلك قال يقال توكيد. معناه في اللغة التوكيد يعني وياه. التقوية نعم تقول اكدت الشيء معنى اكدت شيئا وكدت الشيء ووكدته بمعنى قويته. اكدته وكدته بمعنى قويته. وهو في اصلاح اصطلاح النحويين نوعان. التوقيت او التأكيد يعني تعريفه عند النحويين هذا معنى اصطلاحهن اصطلاح النحويين. نوعان النوع الاول توكيد لفظي. والنوع الثاني توكيد معنوي وليس لفظيا من حيث المعنى. قال التوكيد اللفظي يكون بتكرير اللفظ واعادته بعينه. يعتبر توكيد او تأكيد لفظي. يعني يعاد بعينه او بمرادفه نعم بمرادفه يعني كلمة تشبه التوكيد. مثلا تقول جاء زيد عينه. جاء زيد نفسه مثلا يعني مرادفه سواء اكان اسما نعم نحو جاء محمد محمد جاء محمد محمد يعني ما غيره. محمد المعروف والمعهود في ذهنك. يعني محمد المعروف في ذهنك. فمحمد محمد ماذا نعربه؟ توكيد او تأكيد لمحمد الاول. نعم. سواء كان اسما اللي هو محمد او كان فعلا مثل ماذا؟ جاء جاء محمد تؤكد المجيء الان. الاول تؤكد الاسم. فلان عينه. الثاني تؤكد المجيء مش الاسم. الاسم مفروغ منه. انه جا ولا ما جاش فلذلك تقول جا جا. جاء جاء نعم محمد فجاء الثاني جملة هي توكيد للجملة الاولى اللي هي جاء نعم. سواء كان قال اسما او فعلا او كان حرفا ايضا مثل ماذا؟ نام جاء محمد. محمد نعم نعم جاء محمد محمد ام كان اه ام كان مرادفا لماذا؟ جاء حضر ابو بكر. فجملة حضر رادف لجاء. يعني نفس التفسير. ما معنى جاء؟ بمعنى حضر. يعني وعكس المجيء والحضور شنو هو؟ الغياب. فانت تقول جاء حضر محمد. نعم فانت اكدت اكدت المؤكد بمرادفه وهو حضر. فحضر تأكيد لجاء نعم. هذا بالنسبة الى التوكيد اللفظي فالتوكيد اللفظي نعيد يكون بتكرير اللفظ. نعم. تقول جاء محمد يعني تكرير اللفظ سواء كان اللفظ اسما جاء محمد محمد. او فعلا جاء جاء محمد او كان حرفا نعم نعم جاء محمد او كان مرادفا نحو جاء حضر محمد او ابو بكر ابو بكر نعم هذه اقسام التوكيد اللفظي. نعم. اما التوكيد المعنوي التوكيد المعنوي تابع ايضا هو التابع الذي يرفع يرفع يعني يزيل. ها؟ مش يعني يرفع يكون مرفوعا لا. من حيث الاعراب يعني لأ يعني يزيل يرفع احتمال السهو. هذا التوكيد المعنوي هو التابع الذي يرفع احتمال السهو او التجوز جوز في المتبوع او التجوز في المتبوع فانك لو قلت الامير احتمل انك سهوت او توسعت في الكلام وان غرضك يعني نيتك مجيء رسول الامير. انه رسول الامير امير. رسول الامير امير يعتبر فانت حبيت يعني ترفع من شأن هذا الرسول بدل ان تقول جاء اه رسول الامير يقول جاء الامير. نعم. لانه رسول الامير جاء بماذا؟ بحكم الامير. جاء بخبر الامير. فتقول جاء الامير. فاذا قلت جاء الامير نفسه او قلت جاء الامير عينه ها؟ قال ارتفع الاحتمال وتقرر عند السامع انك لم ترد الا مجيء الامير نفسه. ما مش مقصود انه رسول الامير نفس الامير بذاته. بجسمه بعينه. قال وحكم هذا التابع انه يوافق متبع متبوعه في اعرابه. من حيث الاعراب على معنى انه ان كان المتبوء مرفوعا كان التابع مرفوعا ايضا. نحو حضر خالد نفسه. فالمتبوع من؟ خالد. والتابع من نفسه. اللي هو التوكيد. فتقول نفسه توكيد مرفوع. وعلامة رفعه الضمة الظاهرة على اخره وهو مضاف وهو ضمير متصل مبني على الضم في محل جر مضاف اليه. نعم. حضر خالد نفسه خلينا نعرف جملة ككل. نعم على سبيل التذكير. حضر فعل ماض مبني على الفتحة الظاهرة على اخره. انتم تعلمون ان المبنيات ان المبنيات من الافعال اثنان. الماضي والامر. هذا من جملة الدروس التي اخذتموها سابقا في السنوات الماضية. فالمبني المبني من الافعال اثنان. الماضي والامر. هذا منهما فتقول حضر فعل ما مبني على الفتحة الظاهرة على اخره. لدنيا. فاعل هو الذي قام بالمجيء. فاعل مرفوع وعلامة رفعه الضمة الظاهرة على اخره. ثم تقول نفسه توكيد لخالد. مرفوع وعلامة رفعه الضمة الظاهرة على اخيه. لا يجوز ان تقول جاء خالد نفسي. او جاء خالد نفسه لازم هذا التوكيد يتبعه نعم من حيث الرفع والنصب والخفض. فتقول خالد نفسه نعم. طيب وان كان المتبوع منصوبا. كان التابع منصوبا مثله نحو حفظت القرآن كله. ما شاء الله. الله يجعلنا من هؤلاء حفظة القرآن كله حفظت فعل وفاعل يعني حفظت فعل ماض مبني على الفتح. وسكن لاتصاله بتاء الفاعل والتاء ضمير متصل مبني على الضم في محل رفع فاعل. القرآن مفعول به منصوب وعلامة نصبه الفتحة الظاهرة على اخره كله توكيد لكلمة القرآن. نعم توكيد للمفعول به. وهو منصوب وعلامة نصبه الفتحة الظاهرة على اخره. نعم. رأيتم كله جاء منصوبا لان القرآن جاء منصوبا. نعم وهو مضاف وهو ضمير متصل مبني على الضم في محل في محل جر مضاف اليه. قال وان كان المتبوع مخفوضا. نعم. كان التابع ايضا كذلك. نحو تدبرت في الكتاب كله. لي. تدبرت في الكتاب جار مجرور. نقول كله ولا نقول كله او كله كله كله تدبرت فعل ماض مبني على الفتح وسكن لاتصاله بتاء الفاعل والتاء ضمير متصل مبني على الضم في محل رفع فاعل. في حرف جر مبني على السكون لا محل له من الاعراب. الكتابي اسم مجرور وعلامة جره الكسرة الظاهرة على اخره. والجار والمجرور. متعلقان بالفعل تدبرت نعم. كله توكيد مجرور وعلامة جره الكسرة الظاهرة على اخره وهو مضاف وهي ضمير متصل مبني على الكسر في محل جر مضاف اليه. قال ويتبعه ايضا في تعريفه كما ترى في هذه الامثلة كلها. نعم في الكتاب كله انا يتبعه في التعريف. نعم. قال الفاظ التوكيد المعنوي. ننهي هذا الدرس لان الفاظ التوكيد المعنوي وسوف لا يأخذ معنا كلام كثير لانه لكن نؤجله الى درس قادم ان شاء الله. والحمد لله رب العالمين عليكم ورحمة الله تعالى وبركاته بركاته.</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>
