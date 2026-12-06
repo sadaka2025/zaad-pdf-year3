@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس العاشر مادة النحو</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/nahw/ec10nahws1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس العاشر مادة النحو</h1>
+<p id="sent2">بسم الله الرحمن الرحيم. الحمد لله رب العالمين. وافضل الصلاة واتم التسليم على سيدنا محمد. محمد الصادق الوعد الامين وعلى اله وصحبه وسلم تسليما. وسلم تسليما كثيرا كثيرا كثيرا. رب اغفر لي ولوالدي. ربي ارحمهما كما ربياني صغيرا. كنا ايها السادة الكرام ايها الطلبة الكريم الكرام. كنا قد بينا التوكيد وهو عبارة عن قسم على قسمين. توكيد لفظي وسبق الكلام عليه. واليوم ان شاء الله نبين التوكيد المعنوي واليكم ما قاله ابن الروم في متنه في كتابه الاج الرومية. فلذلك شيخنا واستاذنا الشيخ عبدالسميع يتفظل ويقرأ لنا كلام ابن الروم لاجل ان اقرأ كلام محمد محيي الدين عبدالحميد. شارحوا كلام ابن اج الروم. بارك الله فيك شيخ. وفيكم جزاكم الله خيرا. بسم الله الرحمن الرحيم والصلاة والسلام على سيدنا محمد. وعلى اله وصحبه اجمعين. صلى الله عليه وسلم. يقول المصنف رحمه الله ونفعنا الله بعلومه وعلوم شيخنا وعلومكم وادبكم بارك الله فيكم. الفاظ التوكيد المعنوي. ايوة معناته دخلنا في القسم الثاني من اقسام التوكيل وهو على قسمين توكيد لفظي. والان هذا مجلسنا هذا نتكلم عن التوكيد المعنوي. تفضل. قال ويكون بالفاظ معلومة. وهي النفس والعين وكل واجمعوا وتوابع اجمعوا وهي اكتع وابتع وابصع تقول قام زيد نفسه. ورأيت القوم كلهم ومررت بالقوم اجمعين. هذا كلام ومتن ابن الروم رحمة الله تعالى عليه. شوف كلامه عبارة عن متن لكن كلامه كل كلمة في مكانها. بحيث لو حذفنا كلمة لاختل المعنى. يختل المعنى. هذا معنى قولك متن. نعم. وهذا المتن بامس الحاجة الى شيء من الشروح. حتى يستطيع ويدرك طالب العلم هذا المتن المبارك. نعم. فلذلك شيخنا الشيخ محمد محيي الدين عبدالحميد رحمة الله تعالى عليه. يقول واقول للتوكيد المعنوي الفاظ معينة عرفها عرفها النحات من تتبع كلام العرب ومن هذه الالفاظ النفس والعين. يعني التوكيد المعنوي ايها الاخوة الكرام هي الفاظ معينة. كيف يعني توصلنا اليها؟ قال عرفناها خلالي اه تتبع النحات جمعناه نحو والنحو يعني نحوي. نحوي يعني انسان منسوب لهذا العلم. كقولك دمشقي وتونسي ومغربي الى غير ذلك. فالنحوي نعم. فمجموعه نحات نعم عرفها قال النحات نعم من كيف من تتبع كلام العرب؟ لما تتبعوا كلاما وبحثوا في كلام العرب وجدوا ان التوكيد المعنوي الفاظه معروفة ومعينة ليست كثيرة. ومن هذه من للتبعيض من جملة هذه الالفاظ تقول النفس. والعين نعم جاء زيد نفسه. نعم رأيت محمدا عينه. يعني هو نفسه وعينه نعم. قال ويجب ان يضاف واحد. من هذين الى ضمير عائد على المؤكد نعم عائد على المؤكد ليس المؤكد المؤكد اسم مفعول بفتح الكاف. فان كان المؤكد مفردا. كان الضمير مفردا. ولفظ التوكيد مفردا ايضا تقول جاء علي هذا علي مفرد. فتقول نفسه نعم. جاء المؤكدون مفردا ها كان الضمير مفردا. ولفظ التوكيد ايضا مفردا ايضا فتقول جاء جاء علي فلا يجوز ان تقول نفسه او نفسها او نفس نفسه نفسه او نفسه نعم. فتقول علي نفس نعم. فجاء نقول فعل ماض مبني على الفتحة الظاهرة على اخره. علي فاعل لجاء مرفوعة الفاعل دائما يكون مرفوعا. وعلامة رفعه الضمة الظاهرة على اخره جاء علي نفسه. فنفس نقول توكيد لعلي. مرفوع وعلامة رفعه الضمة الظاهرة على اخره. وهو مضاف ضمير متصل مبني على الضم في محل جر نعم مضاف اليه. كذلك تقول حضر بكر عينه نفس نفسو كي مثل نفسو حضر فعل ماضي مبني على الفتحة الظاهرة على اخره بكر فاعل مرفوع علامة رفعه الضمة الظاهرة على اخره عينه توكيد لبكر. مرفوع وعلامة رفعه الضمة الظاهرة على اخره وهو مضاف. وهو ضمير متصل مبني على الضم في محل جر مضاف اليه. هذا شيء ان كان المؤكد مفردا. قال وان كان المؤكد جمعا يعني مجموع كان الضمير كذلك ضمير الجمع. ولفظ التوكيد ايضا مجموعا. تقول جاء الرجال انفسهم. يعني لا يجوز ان تقول نفسه. لانه الرجال جمع جمع التكسير نعم فنقول انفسهم. المؤكد نعم جاء يعني اه مجموعة لان المؤكد مجموعة التوكيد جاء مجموعة لان المؤكد كان مجموعة. تقول جاء الرجال انفسهم. جاء فعل ماض. مبني على الفتحة الظاهرة على اخره الرجال فاعل مرفوع وعلامة رفعه الضمة الظاهرة على اخره انفسهم. توكيد او تأكيد للرجال مرفوع وعلامة رفعه الضمة الظاهرة على اخره وهو مضاف. هم ضمير متصل مبني على السكون في محل جر مضاف اليه. وحضر الكتاب كتاب عيونهم حضر فعل ماض مبني على الفتحة الظاهرة على اخره الكتاب كتاب فاعل مرفوع وعلامة رفعه الضمة الظاهرة على اخره اعينهم اعين توكيد للكتاب. مرفوع وعلامة رفعه الضمة الظاهرة على اخره وهو مضاف. وهن ضمير متصل مبني على السكون في محل جر مضاف اليه. لانه معروف لديكم وهي قاعدة الضمائر اذا اتصلت بالاسماء في محل جر مضاف اليه. واذا اتصلت بالافعال في محل نصب مفعول به. قال وان كان المؤكد مثنى. احنا ذكرنا المؤكد مفردا او جمعا الان اذا كان المؤكد مثنى افصح ان يكون الضمير مثنى ولفظ التوكيد مجموعا تقول حضر الرجلان انفسهما. وجاء الكاتبان اعينهما حضر فعل ماض مبني على الفتحة الظاهرة على اخره. الرجلان فاعل لي حضر مرفوع. وعلامة رفعه الالف لانه لانه مثنى لان المثنى يرفع بالالف نيابة عن الضمة. نعم. الرجلان والنون عوض عن التنوين فيما لو كان اسما مفردا. عوض عن التنوين في الاسم المفرد. الرجلان انفسهما توكيد الفاعل رجلان مرفوع وعلامة رفعه الضمة الظاهرة على اخره. وهما ضمير متصل مبني على السكون محل جر مضاف اليه. انفسهما مضاف وهما مضاف اليه. كذلك جاء الكاتبان اعينهما. جاء فعل ماض مبني على الفتحة الظاهرة على اخره. الكاتبان فاعل مرفوع. وعلامة رفعه الالف لانه مثنى نيابة عن الضمة لانه مثنى والنون عوض عن التنوين في الاسم المفرد. واعينهما توكيد مرفوع وعلامة رفعه الضمة الظاهرة على اخره. نعم وهما ضمير متصل مبني على السكون في محل جر مضاف اليه. اعين مضاف وهما مضاف اليه. كذلك من الفاظ التوكيد كل. كلمة كل ومثل كل جميع. قال يشترط فيهما اضافة كل منهما يعني كل وجميع الى ضمير مطابق للمؤكد. نحن جاء الجيش كله فكله جاء مطابق للجيش. حضر الرجال جميعهم. لا نقول حضر الرجال جميعا او اجمع اجمع نقول حضر الرجال جميعهم. نعم. خلينا نقوم باعراب ونجري اعراب جملة جاء الجيش كله. جاء. ماض مبني على الفتحة الظاهرة على اخره. الجيش فاعل مرفوع. وعلامة رفعه الضمة الظاهرة على اخره كله توكيد او تأكيد للجيش مرفوع وعلامة رفعه الضمة الظاهرة على اخره وهو مضاف وهو ضمير متصل مبني على الضم في محل جر مضاف اليه. كذلك حضر الرجال جميعهم. حضر فعل ماض مبني على الفتحة الظاهرة على اخره. فاعل مرفوع وعلامة رفعه الضمة ظاهرة على اخره جميعهم. جميع تأكيد او توكيد للرجال مرفوع وعلامة رفعه الضمة الظاهرة على اخره. وهو مضاف وهم ضمير متصل مبني على السكون في محل جر مضاف اليه. ثم قال ومن الالفاظ اللي هي اجمع ولا يؤكد بهذا اللفظ غالبا الا بعد كل كلمة كل ومن الغالب قوله تعالى فسجد لدى الملائكة كلهم اجمعون. ومن غير الغالب قول راجز اذا ظللت الدهر ابكي اجمعا. اذا ظللت الدهر ابكي اجمعا. نعم. يقول هنا من الالفاظ كلمة اجمع لكن هذه اجمع لا يؤكد بها الا بعد كل. تكون مصحوبة بكلمة كل. ومن الغالب هذا في قوله تعالى فسجد الملائكة كلهم اجمع طيب فسجد الفاء نعربها حسب ما قبلها. لانه اما ان تكون الفاء فصيحة او استئنافية نعم سجد فعل فعل فعل ماضي ماض مبني مبني على الفتحة الظاهرة على اخره. سجد من الذي سجد؟ الملائكة. فالملائكة فاعل مرفوع. وعلامة رفعه الضمة الظاهرة على اخره. كلهم كلهم. توكيد او تأكيد للملائكة مرفوع وعلامة رفعه الضمة الظاهرة على اخره وهو مضاف. وهم ضمير متصل مبني على السكون في محل جر مضاف اليه. اجمعون. توكيد ايضا للتوكيد الاول مرفوع وعلامة رفعه الواو لانه جمع جمع مذكر سالم علامة رفعه الواو نيابة عن الضمة لانه جمع مذكر سالم. نعم. والنون عوض عن التنوين في الاسم المفرد نعم اجمعون. نعم. او هو ملحق بجمع المذكر السالم لانه جمع المذكر السالم له ملحقات. مثل ارادون سنون اجمعون. نعم. هذه كلها ملحقات بجمع المذكر السالم. قال ومن غير الغالب هذا في الغالب يعني دائما اذا كل اجمع اجمع يكون لا يذكر الا ان يذكر قبله كل. كذلك من غير الغالب ها قول الراجس اذا اذا ظللت الدهر ابكي اجمعا. اذا ظللت الدهر ابكي اجمعا. هذه اذا نعربها مثلا حرف حرف نعم جواب او تفصيل نعم ظللت نعم ظل يظل اذا ظللت يعني هذه من اخواتي كان هذه ضمير متصل مبني على الضم في محل رفع اسمها. نعم ضللت الدهر. الدهرة خبر ظل. منصوب وعلامة نصبه الفتحة الظاهرة على اخره. ابكي ابكي. فعل مضارع. مرفوع لتجردي عن الناصب والجازم وعلامة رفعه الضمة المقدرة على اخره منع من ظهورها الثقل. ليس التعذر. ابكيوا نعم. ابكي مع ابكي اجمعا. اجمعا توكيت. توكيد لماذا؟ يعني لابكي نعم. فاجمع توكيل مرفوع وعلامة رفعه الضمة المقدرة على اخره منع من ظهورها التعذر. نعم. منع من ظهورها التعذر. ابكي اجمعا. قال المصنف الشارح رحمه الله وربما احتيج الى زيادة التقوية. نعم بالنسبة للمؤكد للمؤكد فجيء بعد اجمع بالفاظ اخرى. احيانا يحتاج يعني المتكلم الى الفاظ اخرى ليقوي توكيده او تأكيده وهي اكتع نعم وابتع. وابصع وهذه الالفاظ لا يؤكد بها استقلالا. يعني مش مستقلة لا بد ان يذكر قبلها توكيد. ويأتي بها بواحد منها للتقوية. نحو جاء القوم اجمعون جاء القوم يعني او اجمعون اكتاعون ابتاعون ابصعون والله تعالى اعلى واعلم. نعم. اه اعرابها بالنسبة لهذه الجملة تقول جاء القوم جاء القوم جاء فعل ماض مبني. على الفتحة الظاهرة على اخره القوم فاعلون. مرفوع وعلامة رفعه الضمة الظاهرة على اخره. اجمعونا اجمعون التوكيد للقوم مرفوع وعلامة رفعه الواو نيابة عن الضمة لانه ملحق بجمع المذكر السالم. كذلك اقطع نفس الشيء. توكيد مرفوع وعلامة رفعه الواو نيابة عن الضمة لانه لانه ملحق بجمع المذكر السالم والنون عوضا عن التنوين في الاسم المفرد ابتاعون. توكيد ايضا. نعم مرفوع وعلامة رفعه الواو نيابة عن الضمة لانه بجمع المذكر السالم والنون عوض عن التنوين في الاسم المفرد. ابا صاعون. توكيل مرفوع وعلامة رفعه اجمعون. وعلامة رفعه آآ الواو نيابة عن الضمة لانه ملحق بجمع المذكر السالم. نعم. والنون عوض عن التنوين في الاسم آآ المفرد. والله تعالى اعلى واعلم. نعم. واليكم ايها الاخوة الطلاب. تلخيص مشجر في هذا الكتاب كتاب من اراد ان يرجع اليه فعليه ان ينسخه بيده في كراس من اجل ان يتمكن ويحفظ هذا الدرس من خلال هذا التشجير. يعني انصح طالب العلم او طالبة العلم ان تكتبه في كراسها. من اجل ان يرسخ هذا الباب في الذهن اكثر فاكثر. والله الموفق للصواب. وبهذا نكون قد انهينا باب التوكيد بقسميه. والحمدلله رب العالمين لمين</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>
