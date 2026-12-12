@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس الحادي عشر مادة التفسير</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/tafsir/ec11tafsirs1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس الحادي عشر مادة التفسير</h1>
+<p id="sent2">بسم الله الرحمن الرحيم والصلاة والسلام على رسول الله. طلبتنا الاعزاء نواصل مع بعض من خلال مادة التفسير وقد وصل بنا الكلام الى سورة الزلزلة من خلال تفسير الجلالين. وكما تعودنا بان نوضح اهداف الصورة في مبدأ الشرح. واهداف هذه الصورة ان يعرف الطالب مفردات السورة ومضامينها. وان يستنتج سورا من احوال يوم القيامة وان يرسخ الايمان بعدل الله تعالى في الحساب والجزاء. اما سورة الزلزلة هي مدنية عن المشهور. وهي تسع ايات. نزلت بعد سورة النساء. وقد تحدثت هذه السورة عن بيان حدوث الزلزال والاضطراب الشديد للارض يوم القيامة. وتناولت ايضا ذهاب الخلائق لموقف العرض والحساب ومقدار العمل والجزاء. فلسائل ان يتساءل فما هي الاحداث التي تصاحب قيام الساعة؟ واين يتجلى العدل الالهي يوم القيامة؟ نمر للكلام عن قريب الالفاظ من خلال هذه الصورة واول كلمة زلزالها هي تحريكها الشديد بما يناسب عظمتها. اثقالها ما في جوف الارض من كنوز واموات. ما لها؟ صيغة استفهام تدل على اندهاش القائل الذي يتعجب من زلزلة الارض. تحدث اخبارها تصرح لك بما جرى فيها من افعال الخير والشر. يصدر المراد بها ينصرف ويخرج. اشتاتا المراد بها متفرقين. ذرة المراد بها. نملة صغيرة وتطلق على اصغر اجزاء الشيء. واشتملت هذه الصورة. على عدة مواضيع اولا حدوث الزلزال في الارض قال الله تعالى اذا زلزلت الارض زلزالها اي اذا تحركت الارض من اسفلها حركة شديدة واضطربت اضطرابا هائلا حتى يتكسر كل شيء عليها. كما قال الله تعالى يا ايها الناس اتقوا اتقوا ربكم ان زلزلة الساعة شيء عظيم. سورة الحج. واخرجت الارض اثقالها اي القت ما في جوفها من الاموات والدفائن. كما قال الله تعالى واذا الارض مدت والقت ما فيها وتخلت واذنت لربها وحقت. وقال الانسان ما لها اي قال كل فرق. من افراد الانسان ما لهذه الارض ولاي شيء زلزلت واخرجت اثقالها. ثانيا من المواضيع اخبار الارض بما وقع على ظهرها. قال الله تعالى يومئذ تحدث اخبارها اي في ذلك الوقت المضطرب. وقت الزلزلة تخبر الارض باخبارها. وتحدث بما عمل الانسان على ظهرها. وينطقها الله سبحانه. لتشهد على العباد. قال ابن عباس في تفسير هذه الاية قال لها ربها قولي فقالت بان ربك اوحى لها اي اذن لها وامرها بان تتحدث وتشهد بوحي الله واذنه يومئذ يصدر الناس اي لذلك اليوم ترجع الخلائق من موقف الحساب وينصرفون متفرقين فرقا فرقا ليروا اعمالهم اي لينالوا جزاء اعمالهم من خير او شر. ثالثا من المواضيع عدل الله تعالى بين عباده بالجزاء والحساب. قال الله تعالى فمن يعمل مثقال ذرة خيرا يره. اي فمن يفعل من الخير مقدار نملة صغيرة او جزء صغير لا يكاد يرى يجده في صحيفته يوم القيامة ويلقى جاءه عليه ومن يعمل مثقال ذرة شرا يره. اي ومن يفعل من الشر مقدار نملة صغيرة يجده كذلك ويلقى عقابه عليه. وهذا مثل ضربه الله تعالى في انه لا يغفل من عمل ابن ادم صغيرة ولا كبيرة، وهو مثل قوله تعالى ان الله لا يظلم مثقال ذرة. يشير هذه السورة اي سورة زلزلة الى تذكير الانسان. بقرب قيام الساعة ووقوف كل شخص على ما قدم بين يديه من خير وشر. كما تؤكد ان عدل الله تعالى يقتضي ان يظهر للانسان كل صغيرة وكبيرة. وان يقيم عليه الحجة بالشهود من نفسه ومن الارض التي كان يعمل على ظهرها. بعد الانتهاء من هذه الصورة نمر الى سورة العاديات من خلال تفسير الجلالين. اما الاهداف المتعلقة في هذه الصورة للطالب ان يعرف مفردات الصورة ومضامينها العامة التي تشتمل عليها. وان يدرك طبيعة الانسان في حبه للمال وجحوده للنعم وان يرسخ الايمان بعلم الله سبحانه وتعالى. بكل شيء. وسورة العاديات مكية وعدد اياتها احدى عشر اية نزلت بعد سورة العصر. تحدثت عن جحود الانسان لنعم ربه عليه وغريزته في حبه الشديد للثروة والمال. وحضت على للخير والعمل الصالح الذي ينفع الانسان حين رجوع الخلائق الى الله للحساب والجزاء يوم القيامة. فكيف جحد الانسان نعمة ربه؟ وما هي غريزته في حبه للثروة والمال؟ نمر للكلام عن غريب الالفاظ. العاديات المراد بها الخيل التي تعدو في الغزو ضبحا صوت انفاس الخيل اذا جرت فالموريات الخيل التي توري النار اي توقدها بحوافلها قدحا المراد بها الظرب لاخراج النار المغيرات صبحا الخيول التي تهجم على العدو في الصباح الباكر. نقعا اي غبارا لكنود لكفور بنعم الله لشهيد اي لشاهد على نفسه بالاستمرار. الخير المراد به المال. بعثر اي اخرج ما في القبور بقوة. واشتملت هذه الصورة على مواضيع. منها قسم الله على جحود الانسان لنعم ربه تعالى. قال الله تعالى والعاديات ضبحا اي اقسم بخيل المجاهدين المسرعات. في الكر على العدو والتي يسمع لانفاسها صوت عند عدوها. فالموريات قدحا اي الخيل التي تخرج شرر النار من الارض بوقع حوافيرها على الحجارة من شدة الجري. فالمغرات صبحا اي التي تغير على العدو وقت الصباح قبل طلوع الشمس فاثرن به نقعا اي فاثارت الخيل الغبار الكثيف لشدة العدو في الموضع الذي اغارت فيه فوسطنا به جمعا اي فتوسطنا به جموع الاعداء واصبحنا وسط المعركة. ان الانسان لربه لكنود اي ان الانسان لجاحد لنعم ربه. شديد الكفران. وانه على ذلك لشهيد. اي وان الانسان لشاهد على كفره لا يقدر ان ينكره لظهور اثره عليه وانه لحب الخير لشديد. اي وانه لشديد الحب للمال. حريص على جمعه. ثانيا علم الله تعالى بجميع احوال العباد واعمالهم. قال الله تعالى. افلا يعلم اذا بعثر ما في القبور وحصل ما في الصدور؟ اي افلا يعلم هذا الجاهل اذا اثير ما في القبور واخرج ما فيها من الاموات وجمع وابرز ما في الصدور من اسرار وخفايا التي كانوا يأسرونها ان ربهم بهم يومئذ لخبير اي ان ربهم لعالم بجميع ما كانوا يصنعون ومجازيهم عليه اوفر الجزاء. وتشير هذه الصورة الى مظهر من مظاهر نعم الله على عباده التي تتجلى في نعمة الخيل. التي جعلها الله تعالى خدمة للانسان. كما تشير الى تحذير الانسان من جحود النعمة وعدم شكر الله عليها وتهدف ايضا الى تحرير الانسان من عبودية المال. واتخاذه غاية في الحياء. الى هنا تنتهي حلقتنا على امل اللقاء بكم في لقاء قادم ان شاء الله تعالى تقبلوا مني فائقة احياتي والسلام عليكم ورحمة الله تعالى وبركاته.</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>

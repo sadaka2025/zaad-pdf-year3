@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس الحادي عشر مادة الحديث</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/hadith/ec11hadiths1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس الحادي عشر مادة الحديث</h1>
+<p id="sent2">السلام عليكم ورحمة الله وبركاته. اهلا وسهلا ومرحبا بطلاب العلم. اهلا وسهلا بوصية رسول الله صلى الله عليه وسلم. فتح الله علينا وعليكم وجمعنا بالنبي صلى الله عليه وسلم. انه على ذلك قدير وبالاجابة جدير. الحمد لله ان وفقنا الله سبحانه وتعالى ان ندرس العلوم الشرعية. الحمد لله ان يسر لنا آآ وشرح صدورنا للايمان شرح صدورنا للاسلام شرح صدورنا دراسة العلوم الشرعي. هذه دراسة العلوم الشرعية تحتاج الى مجاهدة. تحتاج الى مثابرة. تحتاج الى نفس. تحتاج الى صبر. لكن انما يوفى الصابرون اجرهم بغير حساب. باذن الله اه الله سبحانه وتعالى الذي ثبته في هذا الطريق طريق وعر. طريق الانبياء ليس فيه الزرابية المبثوثة ليس فيه سجاد الاحمر بل هو آآ طريق اه فيه عقبات طريق اه فيه مواجهات النفس طريق لا يحبه الشيطان تجد عقبات اه الوقت يداهمك. ليس هنالك اه اه فراغ. وبالتالي كل انسان منا الذي قال الله تعالى والذين جاهدوا فينا لنهدينهم سبلنا الانسان يذوق طعم الايمان. طعم حلاوة الايمان لما يصبر ويصابر. قال اصبروا وصابر. يصبر نفسه بعض المرات النفس تقلق. ببعض المرات النفس. تقول انا نقرأ في القرآن ونقلق نعم يعني لان غير متعودة. فلذلك بالمجاهدة بالمجاهدة ولذلك والنفس ما عودتها تتعود. نعيدها ونلزمها ونلزمها نلزمها حتى تحب طاعة الله تحب طاعة النبي صلى الله عليه وسلم مع اه اه رقم اثنا عشر وهو الحديث المشهور. قال مشهور مروي فوق ما ثلاثة. شف العزيز ماذا قال هنا. العزيز مروي اثنين او ثلاثة. اما المشهور مرويه فوق ما ثلاثة. يعني الحديث المشهور هو فوق زائد ثلاثة كاربعة. لكن في كلام النظم آآ نظران. احدهما الايطاء. وثاني ما هو الاهم ان ما عرف به المشهور ليس المعروف. يعني كثير يقول حديث مشهور يعني معروف لا ليس لديه. فالذي في النخبة وغيره ما له طرق محصورة باكثر من اثنين سمي به لشهرته ووضوح امره. نعم قد يوهم كلام ابن مندا ما قاله الناظم فانه قال الغريب كحديث زهرة آآ كحديث الزهري وقتادة مما يجمع حديث اذا انفرد الرجل بالحديث يسمى غريبا. فان روى عنه رجلان او ثلاثة واشتركوا يسمى عزيزا. فان روى الجماعة عنهم حديثا يسمى مشهورا. وليس بصريح فيما قاله الناظم. فقد قرر شيخ الاسلام. على ما يفيد ان المراد بالجماعة في كلامه الثلاثة فما فوق. اللهم الا ان يجاب بان لفظ فوق مقدم من التأخير والاصل ثلاثة فوق. على حد ما قيل في قوله تعالى فان كانوا نساء فوق اثنتين اي ثلاثة فما فوق. ثم المشهور هو المستفيض. يعني لما اقوله المشهور اول مستفيض كلمة واحدة نفس الحديث. عند جماعة من الفقهاء يسمون المشهور مستفيض لانتشار وشيوعه في الناس. وبعضهم غاير بينهم بان المستفيض يكون من في ابتداء والتوائه سواء. يعني عدد ولا الاربعة والخمسة من البداية الى النهاية سواء. والمشهور اعم من ذلك بانه يشمل اوله او منقول عن واحد. لذلك اه نعاود تعريف الحديث المشهور. ما رواه الثلاثة فاكثر ولو من طبقة واحدة ما لم يبلغ حد التواتر. القول الثاني هو قول مصنف ما رواه فوق ثلاثة ولو من طبقة واحدة كاربعة وكذلك لم يبلغ حد التواتر. الان عندنا الفوائد الاولى الفائدة الاولى قد يكون الحديث عزيز مشهور. كحديث نحن الاخرون السابقون يوم القيامة. فهو عزيز عن النبي صلى الله عليه وسلم رواه عنه حذيفة ابو هريرة. هو البداية الصحابة ومشهور عن ابي هريرة رواه سبعة. يعني اللي رواه عن سيدنا ابي هريرة السبعة. يعني هو كان من في طبقة الصحابة وعزيز. لكن بعد الصحابة اصبح مشهور عن ابي هريرة رواه عنه سبعة ابو سلمة وابن عبدالرحمن وابي حازم وطاغوس والاعرج وهمام وابو صالح وعبدالرحمن مولى امي برث الثاني وصف الحديث بالعزيز او المشهور وكذلك بالغريب لا ينافي الصحة ولا الضعف. لان قد يكون الحديث صحيح. قد يكون الحديث العزيز او المشهور او الغريب قلنا الغريب فيه سند واحد. العزيز فيه اثنين فما فوق آآ آآ المشهور ثلاثة فما فوق اربعة او خمسة. هؤلاء الانواع ما حكمهم؟ وقولنا نحنا نحطوه في الغربال. ان وافقوا شروط الصحة فصحيح ان لم يوافقوا شروط الصحة فالحسن ان لم يوافقوا شروط الحسن فهو ضعيف. يعني قد يكون ضعيف وقد يكون عزيز صحيح وقد يكون عزيز حسن. قد يكون مشهور ضعيف قد يكون مشهور. حسن قد يكون مشهور صحيح. بل قد يكون كل من الثلاثة صحيحا والمراد به ما يشمل الحسن وقد يكون ضعيفا لكن الظعف في الغريب اكثر. لانه سند واحد ما يجبرش. ومن آآ ثم كره جمع من الائمة تتبع الغرائب. يعني يتبع كان الحديث اللي فيه سند واحد. وبالتالي اذا سند واحد لا يجبر. وبالتالي تلقى فيه اكثر الغرائب هذه تلقى فيها آآ رجل ضعيف وبالتالي سيضاعف الحديث. فالصحيح المشهور كحديث ان يعني هو مش هيعطينا امثلة. صحيح وهو مشهور. ان الله لا يقبض العلم الانتزاعا بقلب العلماء بل آآ انتزاعا بقبض العلماء انما يقبض العلم بقبض العلماء. والحديث من اتى الجمعة فليغتسل. ابو الزوز احاديث مشهورة. ومع ذلك صحح وهنا توش يجيونا مشهور ولم يصح كحديث من بشرني بخروج اذار بشرته بالجنة. هذا مشهور في السنة الناس لكنه غير صحيح. وحديث نحركم يوم صومكم. يقول لك باش نحركم باش هو حديث مشهور على عامة الناس لكنه غير صحيح. فانهم مشهوران ولا اصل لهما. هنالك مشهور وضعيف وذلك كثير. سيأتي بامثلة الغريب ان شاء الله. قال ولم يمثل العراقي للعزيز مع نقله عن الائمة انه يكون منه الصحيح والظعيف. يعني العزيز قد يكون صحيح وضعيف. الثالث قسموا المشهور الى شهرة مطلقا بين المحدثين وغيرهم كحديث المسلم من سلم المسلمون من لسانه الحديث الناس كلها تعرفه. ومشهور على السنة الناس والفقهاء والمحدثين. والى مشهور عند المحدثين خاصة كحديث ان رسول الله صلى الله عليه وسلم قناة شهرا بعد الركوع يدعو على ريع وذكور هذا لا يعرفه الا المحدثين او الفقهاء. قليل من الناس العوام. هذايا مشهور على السنة الفقهاء والمحدثين اما عوام الناس الغير مشهورة عندهم. فهذا اتفق عليه الشيخان من رواية سلمان التيمي عن ابي مجلس وابي آآ عن ابي مجلس عن انس ورواه عن انس جمع غير ابي مجد ثم عنه جماعة غير التلميذ ثم جماعة عن التيمي بحيث اشتهر بين المحدثين غيرهم فربما استغربوا لان الغالب رواية التيمي عن انس بلا واسطة وهذا بواسطة. وينقسم المشهور ايضا الى متواتر وغيره فكل متواتر. متوتر لا ليس له عدد محصور. مشهور. ولا عكس ليس كل المشهور متواتر. وان غلب المشهور في غير التواتر وهو ما رواه جمع عن جمع. الان الحديث المتواتر. ما هو الحديث ما رواه حط بين قوسين تعريف حط في الصفحة ما رواه جمعا عن جمعة تعريف الحديث المتواتر. ما رواه جمع عن جمع بلا حصر عدد معين ولا صفة مخصوصة بحيث يبلغون حد تحيل العادة على وهكذا. يعني يستحيل يجتمعوا مثال خمسين من الصحابة. رووا حديث عن ثمانين عن مئة عدد لا يمكن حصره. هادوما يستحيلوا ان يجتمعوا ويقولوا قال الرسول صلى الله عليه وسلم هم يتفقوا على كذب حديث النبي صلى الله عليه وسلم. قال تستحيل العادة تواطؤهم اجتماعهم على الكذب. كحديث او احاديث متواترة مستحيل يعني يتواطؤوا على الكذب. قال النبي صلى الله عليه وسلم من كذب علي متعمدا فليتبوأ مقعده من النار. فقد رواه من الصحابة مئة واثنان مئة واثنين من الصحابة منهم العشر المبشرون بالجنة. اي هادوما مية واثنين من الصحابة. لكن من التابعين كم؟ الاف مؤلفة. منهم العشرة ونص على تواتره ابن عبدالبر. وكحديث رفع اليدين في الصلاة. الله اكبر تكبيرة الاحرام. فقد رواه خمسين من الصحابي. منهم العشرة وجعله ابن الجوزي متواترا. الى غير ذلك من الاحاديث فدعوة ابن الصلاح عزته يعني المشهور المتواتر قليل. غير عدمه ممنوع. وقد شنع على غيره في شرح النخبة به. والمتواتر بشروط المتقدمة يفيد العلم الضروري. يعني مستحيل ننكره. كيما القرآن لا احد يستطيع ينكره لانه رواه جمع عن جمعا عن جمع حتى وصلينا. يفيد العلم اليقيني. اللي هو العلم الظروري وهو الذي يظطر اليه الانسان بحيث لا يمكن دفعه. هذا هو المعتمد. وقيل قول ثاني لا يفيد العلم الا النظر. يعني مثل ما نقول لك واحد مع واحد. الناس الكل تقول اثنين. هذيا ما ما يحتاجش تخدم مخك. اما نقول لك واحد هو نصف او ما هو يساوي ربع العشر اثنا عشر. او نصف العشر اثنى عشر الاثنين العشر تبعها العشر اه اه لي آآ والنصف هذا يحتاج الى آآ يسمى علم النظري. وقيل لا يفيد العلم الا نظريا وليس بشيء ثم اطال في رده. وما تقدم انه لا لا يحصره عدد معين هو الصحيح. المتواتر ما نقولوش ستين سبعين. لا. عدد ما نجموش نحصره. وبعض المحدثين قال من عينه في اربعة لابد رواه اربعة سوى الصحابة او التابعين. وبعضهم قيل خمسة وقيل سبعة وقيل عشرة قال السوتي وهو الاقرب عندي. وقيل اثنا عشر وقيل اربعين رجلا وقيل سبعين وقيل غير ذلك. كفاش هما يعتمدوا هذه الحسابات؟ مثال آآ اثنا عشر رجلا اه اربعون يوما سبعون رجلا لميقاتنا كل واحد اخذ هذه الكلمات من القرآن وقالوا المتواتر هذه العدد لا يمكن ردهم. وقيل غير ذلك. قال الحافظ وتمسك كل قائل بدليل جاء فيه ذكر ذلك العدد فافاد العلم. وليس بلازم يضطرد في غير الاحتمال الاختصاص. نحن المتواتر ما هو؟ كما اخبر ابن حجر وهو الصحيح انه لا يحصره عدد معين وهو الصحيح. ما هو تعريف المتواتر هو ما رواه جمع عن جمع من البداية الى النهاية استحالت العادة على تواطئهم واجتماعهم على الكذب. هذا هو الحديث المتوتر. لا يمكن دفعه. يلزم نقبله مئة بالمئة. اسأل الله سبحانه وتعالى ان يعلمنا ما ينفعنا انه على ذلك قدير بالاجابة جديرا. المتواتر حكم القبول مباشرة. حديث متواتر. من القول المشهور ممكن نحطوه في الغربال. صحيح ضعيف حسن. العزيز نحطوه في الغربال. المتواتر. ما فماش متواتر ضعيف. ما فماش متواتر مكذوب. المتواتر قوة في الصحة. اسأل الله ان يعلمنا ما ينفعنا انه على ذلك قدير بالاجابة جدير. والسلام عليكم ورحمة الله وبركاته.</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>

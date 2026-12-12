@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس الحادي عشر مادة الفقه</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/fiqh/ec11fiqhs1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس الحادي عشر مادة الفقه</h1>
+<p id="sent2">اعوذ بالله من الشيطان الرجيم. بسم الله الرحمن الرحيم. وصلى الله على سيدنا محمد وعلى اله الطيبين الطاهرين. ورضي الله عن الصحابة والتابعين لهم باحسان الى يوم الدين. وارض عنا معهم يا ارحم الراحمين اللهم امين. اللهم لا علم الا ما علمتنا. فعلمنا وفهمنا وفقهنا واستعملنا في خدمة دينك يا رب العالمين. هذا الدرس الحادي عشر. وهو في احكام الاذان والاقامة. وفي هذا الدرس نحاول ان نتعرف الاذان والاقامة وحكمهما. وكذلك ادراك وقت الاذان والاقامة للصلاة صفتهما. وكذلك ان نمتثل الاثر التعبدي لمعاني الاذان. من المبادئ المقررة في الشريعة الاسلامية الغراء. التعاون على الخير والدعوة اليها. ليتحقق التلاحم والترابط بين افراد الامة المحمدية. لذلك شرع الاسلام الحنيف ما يعزز سبل هذا التلاحم والتعاون والتضامن مثل الاذان والاقامة. ولذلك كان لزاما ان نعرف ما هو مفهوم الاذان والاقامة؟ وما حكمهما؟ وما هي الفاظهما؟ قال الامام ابن ابي زيد رحمه الله تعالى باب في الاذان والاقامة. الاذان واجب في المساجد والجماعات الراتبة. فاما الرجل في خاصة نفسه فان اذن فحسنوا ولا بد له من الاقامة. واما المرأة فان اقامت فحسن. والا فلا حرج. ولا يؤذن لصلاة قبل وقتها الا الصبح. فلا بأس ان يؤذن لها في السدس الاخير من الليل. والاذان الله اكبر. الله اكبر. اشهد ان لا اله الا الله. اشهد ان لا اله الا الله اشهد ان محمدا رسول الله اشهد ان محمدا رسول الله ثم ترجع بارفع من صوتك اول مرة. فتكرر التشهد فتقول اشهد ان لا اله الا الله. اشهد ان لا اله الا الله اشهد ان محمدا رسول الله اشهد ان محمدا رسول الله حي على الصلاة. حي على الصلاة. حي على الفلاح. حي على الفلاح. فان كنت في نداء الصبح زدت ها هنا. الصلاة خير من النوم. الصلاة خير من النوم ولا تقل ذلك في غير نداء الصبح. الله اكبر. الله اكبر لا اله الا الله مرة واحدة. والاقامة وتر الله اكبر اكبر. اشهد ان لا اله الا الله اشهد ان محمدا رسول الله حي على الصلاة. حي على الفلاح قد قامت الصلاة الله اكبر. الله اكبر لا اله الا الله. شرح غريبي الالفاظ. قوله الاقامة اي النداء للصلاة. من قولهم اقام الصلاة نادى اليها. قوله حي على الصلاة اي هلموا واقبلوا اليها. يشتمل هذا الدرس على محورين رئيسين هما. اولا الاذان والاقامة وحكمهما. مفهوم الاذان والاقامة. الاذان لغة الاعلام. وشرعا الاعلام بدخول وقت الصلاة بالفاظ مخصوصة. والاقامة شرعا الفاظ مخصوصة تذكر على وجه مخصوص عند الشروع في الصلاة المفروضة ذات الركوع والسجود. ويدل على مشروعية الاذان الكتاب والسنة والاجماع. اما الكتاب فقوله سبحانه وتعالى اذا نودي للصلاة من يوم الجمعة. واما السنة فما رواه الامام ابو داوود في سننه والبيهقي في الكبرى باسناد صحيح عن عبد الله بن زيد بن عبد ربه المازني الانصاري. قال لما امر رسول الله صلى الله عليه واله وسلم بالناقوس يعمل ليضرب به للناس لجمع الصلاة. طاف بي وانا نائم رجل يحمل ناقوسا في يده. فقلت يا عبدالله اتبيع الناقوس؟ قال وما تصنع به؟ قلت ندعو به الى الصلاة. قال افلا ادلك على ما هو خير من ذلك؟ فقلت له بلى. فقال فقال تقول الله اكبر الله اكبر. الله اكبر الله اكبر. اشهد ان لا اله الا الله اشهد ان لا اله الا الله اشهد ان محمدا رسول الله. اشهد ان محمدا رسول الله. حي على الصلاة. حي على الصلاة. حي على الفلاح. حي على الفلاح. الله اكبر اكبر اله الا الله. قال ثم استأخر عني غير بعيد ثم قال وتقول اذا اقمت الصلاة الله اكبر الله اكبر الى اخر الاقامة. فلما اصبحت اتيت رسول الله صلى الله عليه واله وسلم فاخبرته بما رأيت فقال انها لرؤيا حق ان شاء الله فقم مع بلال فالقي عليه ما رأيت فاليؤذن به. فانه اندى صوتا منك. قال فقمت مع بلال فجعلت القيه عليه ويؤذن به. قال فسمع ذلك عمر ابن الخطاب وهو في بيته فخرج يجر رداءه. ويقول والذي بعثك بالحق يا رسول الله لقد رأيت مثل ما رأى. فقال رسول الله صلى الله عليه واله وسلم فلله الحمد. واما الاجماع فلقول الامام شهاب الدين القرافي اجمعت الامة على مشروعية الاذان. وذكر الامام الجلال جلال الدين السيوطي في الخصائص الصغرى ان الاذان الشرعي من خصائص هذه الامة. اي الامة المحمدية وشرع في السنة الاولى من الهجرة. حكم الاذان. الاذان فرض كفاية في الامصار. وسنة مؤكدة في المساجد وعند وجود الجماعات الراتبة. ودليل ذلك امره صلى الله عليه واله وسلم به. ومواظبتهم عليه في زمنه وغيره. واظهاره في جماعات ومستحب للرجل ان كان مسافرا. وذلك لما صح عن سيدنا ابي سعيد الخدري رضي الله عنه ان رسول الله صلى الله عليه واله وسلم قال له اني اراك تحب الغنم والبادية. فاذا كنت في غنمك وباديتك فاذنت بالصلاة. فارفع صوتك بالنداء فانه لا يسمع مدى صوت المؤذن جن ولا انس ولا شيء الا شهد له يوم القيامة. قال سيدنا ابو سعيد سمعته من رسول الله صلى الله عليه واله وسلم. رواه البخاري. وفي حكم الاذان قال المصنف رحمه الله والاذان واجب في المساجد والجماعات الراتبة. فاما الرجل في خاصة نفسه فان اذن فحسن. حكم الاقامة. الاقامة سنة مؤكدة للرجل. وهي اكد من الاذان. لاتصالها بالصلاة. وان اقام المصلي وشغل عن الصلاة طال الوقت الاقامة واعيدت. ولا تسن الاقامة في حق المرأة. فان اقامت فحسن. وفي ذلك قال المصنف رحمه الله ولابد له من الاقامة. واما المرأة فان اقامت فحسن والا فلا حرج. ثانيا وقت الاذان والاقامة وصفتهما. وقت الاذان والاقامة. وقت الاذان هو حين يتحقق دخول وقت الصلاة. فلا يجوز ان يؤذن لاي صلاة من الصلوات الخمس او الجمعة قبل وقتها. الا صلاة الصبح. فانه يستحب ان يؤذن لها قبل طلوع الفجر بقليل. ليستعد النائم ويوتر القائم ويمسك الصائم ثم يؤذن لها ثانيا عند دخول الوقت يدل لذلك ما جاء عن سيدنا سالم بن عبدالله. عن ابيه ان رسول الله صلى الله عليه واله وسلم قال ان بلالا يؤذن بليل فكلوا واشربوا حتى ينادي ابن ام مكتوم. ثم قال وكان رجلا اعمى لا ينادي حتى يقال له اصبحت اصبحت. رواه البخاري. واما وقت الاقامة فقبل الاحرام بالصلاة. مباشرة ولا يجوز الفصل بينها وبين الاحرام بالصلاة بشيء والا وفي ذلك قول المصنف ابن ابي زيد رحمه الله ولا يؤذن لصلاة قبل وقتها. الا الصبح فلا بأس ان يؤذن لها في السدس الاخير من الليل. اما صفة الاذان. صفة الاذان الله اكبر الله اكبر. اشهد ان لا اله الا الله. اشهد ان لا اله الا الله. اشهد ان محمدا رسول الله. اشهد ان محمدا رسول الله. اشهد ان لا اله الا الله اشهد ان لا اله الا الله اشهد ان محمدا رسول الله. اشهد ان محمدا رسول الله حي على الصلاة. حي على الصلاة. حي على الفلاح. حي على الفلاح. الله اكبر. الله اكبر اله الا الله. والتكبيران الاولان بصوت مرتفع. والتشهد ان الاولان بصوت منخفض اخيران وما بعدهما الى اخر الاذان بصوت مرتفع. الذي هو الترجيع. ويزاد في اذان الصبح فقط قبل التكبيرتين الاخيرتين. الصلاة خير من النوم. الصلاة خير من النوم. والتهليل مرة واحدة. وفي ذلك يقول ابن ابي زيد والاذان الله اكبر الله اكبر الى قوله لا اله الا الله مرة واحدة. اما صفة الاقامة. جميع الفاظ الاقامة وتر. ما عدا التكبير وهي الله اكبر الله اكبر اشهد ان لا اله الا الله اشهد ان محمدا رسول الله. حي على الصلاة حي على الفلاح. قد قامت الصلاة. الله اكبر. الله اكبر لا اله الا الله وافراد لفظ الاقامة هو المذهب. فان شفعت لا تجزئوا على المشهور من المذهب وعليه اعادة الاقامة. وفي ذلك يقول المصنف رحمه الله والاقامة وتر الله اكبر الله اكبر الى قوله الله اكبر الله اكبر لا اله الا الله. ومن مقاصد الشريعة الاسلامية الغراء في هذا الباب استشعار المؤمن عظمة الاذان للصلوات الخمس. اذ هو نداء ودعوة الى حضور بيت الله لاداء حق الشكر لله الخالق الرازق المنعم بالاستجابة لطاعته وذكره وعبادته واستشعار بفضل الاقامة اذ هي اشعار بالدخول في حرمة اعظم العبادات. واختم هنا بنقل للشيخ العلامة شمس الدين ابي عبدالله محمد بن محمد بن عبدالرحمن الترابلسي المغربي المعروف بالحطاب الرعيني رحمه الله قال فيه وقال صاحب القوانين يريد كتاب القوانين الفقهية في تلخيص مذهب المالكية للامام ابي القاسم محمد بن جزي الكلبي الغرناطي. الاذان سنة مؤكدة. وقيل فرض كفاية. وقيل خمسة انواع اولا واجب وهو اذان الجمعة. ومندوب وهو لسائر الفرائض في المساجد. وحرام وهو اذان المرأة واجاز الشافعي ان يؤذن النساء. ومكروه وهو الاذان للنوافل. واجازه للفوائت ابن حنبل وابو حنيفة. ومباح وهو اذان المنفرد. وقيل مندوب. هذا وصلى الله على سيدنا محمد وعلى اله وسلم.</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>
