@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس الثاني عشر مادة التفسير</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/tafsir/ec12tafsirs1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس الثاني عشر مادة التفسير</h1>
+<p id="sent2">بسم الله الرحمن الرحيم. والصلاة والسلام على رسول الله. طلبتنا الاعزاء نلتقي مجددا مع درس جديد من خلال مادة التفسير. وقد وصل بنا الكلام الى سورة القارعة من خلال تفسير الجلالين. وكما تعودنا دائما لاننا نوضح اهداف متعلقة بالصورة للطالب في بدء كل سورة. والهدف الاول من هذه الصورة. ان يعرف الطالب مفردات سورة القارعة ومضامينها. وان يدرك صورا من احوال يوم القيامة واهواله. وان يقوي ايمانه باليوم الاخر. ان يستعد للقاء الله عز وجل. وسورة القارعة مكية نزلت بعد سورة قريش. عدد اياتها احدى عشر اية. وقد تناولت الحديث عن اهوال يوم القيامة وشدائدها واشارت الى بعض امارات الساعة واختتمت بالحديث عن نصب الموازين للحساب يوم القيامة. حيث يعدل الله تعالى بين عباده فتجزى كل نفس بما عملت ولسائل ان يسأل ما هي احوال الناس يوم القيامة؟ وكيف يمكن ان يقوي ايمانه باليوم الاخر. اذهب للكلام عن الالفاظ الغريبة من خلال هذه الصور. القارعة من اسماء يوم القيامة. سميت بذلك لانها تقرع القلوب باهوالها. ما القارعة؟ استفهام يدل على التهويل. كالفراش الحشرة التي تترامى على ضوء السراج ليلا. المبثوث المفرق المنتشر. كالعهن المراد به كالصوف بالالوان. المنفوش الذي نفش وفرقت شعراته بعضها عن بعض. فامه هاوية مرده ومصيره النار. التي يهوي فيها. وقد اشتملت هذه الصورة على عدة مواضيع. اولا هول يوم القيامة. وبعض احواله قال الله تعالى القارعة ما القارعة؟ القيامة واي شيء هي القيامة؟ انها اعظم من ان توصف او تصور. وما ادراك ما القارعة زيادة تهويل لها اي شيء اعلمك ما شأن القيامة في اهوالها على النفوس؟ يوم يكون الناس كالفراش المبثوث. يحدث ذلك عندما يخرج الناس من قبورهم فزعين كالجراد المنتشر. يموج بعضهم في بعض بحيرة ان يدعوا الى الحساب وتكون الجبال كالعهن المنفوش. وهذا وصف ثان من اوصاف ذلك اليوم المهول. اي وتصير الجبال كالصوف المنتثر المتطاير. تتفرق اجزاؤه وتتطاير في الاجواء. ثانيا من المواضيع عدل الله تعالى في الحساب والجزاء. ذكر الله تعالى الناس يوم القيامة وانقسامهم الى شقي وسعيد فقال فاما من ثقلت موازينه اي رجحت موازين حسناته وازدادت حسناته على سيئاته. فهو في عيشة رابية اي فهو ينعم في عيش هنيء رغيد سعيد. واما من خفت موازينه اي نقصت حسناته عن سيئاته او لم تكن له حسنات. يعتد بها فامه هاوية فمسكنه مصيره نار جهنم يهوي في قعرها وتظنه اليها كما تظن الام اولادها اليها. ثالثا من المواضيع بعض اوصاف جهنم. قال تعالى وما ادراك ما هي؟ استفهام للتفخيم والتهويل. اي وما اعلمك ما الهاوية. ثم فسرها بقوله نار حامية اي هي نار شديدة الحرارة قد خرجت عن حد المعهود فان حرارة اي نار قد سعرت والقي فيها اعظم الوقود. لا تعادل حضارة جهنم اجارنا الله منها بفضله وكرمه. وهذه الايات تبين يوم القيامة الذي وصفه الله باوصاف كثيرة. وتقسم الناس يوم القيامة الى قسمين بحسب اعمالهم. وتدعو الى لفت انتباه الانسان في الحياة لتحقيق وظيفته الاساسية في الوجود وهي عبادة الله تعالى والاستعداد للقائه يوم القيامة بالاكثار من فعل الخير. وينتقل بنا الكلام الى صورتي التكاثر والعصر. من خلال تفسير الجلالين. وعلى الطالب ان يعرف مفردات الصورتين بمضامينهما. وان يستنتج من الصورتين تحذير الله الناس من الاشتغال بالدنيا ونسيان الاخرة وان يتمثل في سلوكه. خلق التواصي بالحق والتواصي بالصبر. اولا سورة التكاثر هي مكية وعدد اياتها ثمان وسورة العصر ايضا مكية وعدد اياتها ثلاث. وقد تحدثت سورة التكاثر عن بيان اشتغال الناس بملذات الحياة ومغرياتها. واشتملت على انذار الله تعالى لمن كانت هذه حاله وتضمنت سورة العصر قسم الله العظيم بالعصر على ان الايمان والعمل الصالح والتواصي بالحق والصبر هو السبيل الوحيد للنجاة من الخسران يوم القيامة. فلسائل ان يسأل ما هي خطورة انشغال الناس بملذات الحياة وشهواتها؟ وكيف بينت سورة العصر؟ قيمة العمل الصالح. ننتقل للكلام عن غريب الالفاظ من خلال السورة الاولى. الهاكم اي شغلكم وانساكم طاعة الله التكاثر اي التفاخر بالاموال والاولاد والرجال. والعصر الواو وابو قسم والعصر هو الدهر. خسر المراد بها النقصان. اشتملت الصورتين على عدة مواضيع. اولا اشتغال الناس بجمع المال وتكفيره ونسيان الاخرة. قال الله تعالى الهاكم التكاثر. حتى زرتم المقابر. اي شغلكم التفاخر والتباهي بالاموال والاولاد والاعتناء بكثرتها وتحصيلها عن طاعة الله والعمل للاخرة. حتى ادركهم الموت. وانتم على تلك الحال. ثانيا من المواضيع وعيد الله تعالى لمن شغلته الدنيا عن الاخرة قال الله تعالى كلا هذا ردع وتنبيه. على انه لا ينبغي للانسان ان تكون الدنيا جميع همه ويضيع دينه واخرته. سوف تعلمون. ثم كلا سوف تعلمون. اي سوف تعلمون عند الموت سوء عاقبة ما كنتم عليه من هذا التكاثر الذي يؤدي الى التدابر والاحقاد واهمال العمل للاخرة. كلا لو تعلمون علم اليقين هذا تكرير للردع والتخويف. اي لو تعلمون حالكم يوم القيامة لما اشتغلتم بجمع الاموال ومراكمته. لترون الجحيم اي لا تشاهدن النار في الاخرة. ثم لترونها عين اليقين. اي ثم لترون الجحيم الرؤيا التي لا شك فيها. انكم سوف تسألون عن نعيم الله في الدنيا التي انستكم الاخرة. ننتقل الى سورة العصر. قيمة الايمان والعمل الصالح. قال الله تعالى عصر. ان الانسان لفي خسر. اقسم الله تعالى بالدهر لما فيه من احداث وعبر يستدل بها على قدرة الله وعلمه وحكمته. الا الذين امنوا وعملوا الصالحات اي جمعوا بين الايمان والعمل الصالح. فهؤلاء هم الفائزون. لانهم قدموا العمل للاخرة الباقية على العمل للدنيا الفانية. واصوا بالحق. اوصى بعضهم بعضا بالحق وهو الامر بالثبات. الذي لا يسوغ انكاره. وهو الخير كله من توحيد الله وطاعته واتباع كتبه ورسله. وتواصوا بالصبر. وتواصوا بالصبر على الشدائد والمصائب. وعلى فعل الطاعات وترك المحرمات. وتقرر الايات ان الله حكم بالخسران على جميع الناس الا من اتى بهذه الاشياء الاربع. الا وهي الايمان العمل الصالح بالحق والتواصي بالصبر. فيكون العبد قد جمع بين القيام بحق الله وحق العباد الى هنا تنتهي حصتنا على امل اللقاء بكم في لقاء جديد تقبلوا مني تحياتي والسلام عليكم ورحمة الله تعالى وبركاته.</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>

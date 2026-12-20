@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس الثاني عشر مادة الحديث</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/hadith/ec12hadiths1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس الثاني عشر مادة الحديث</h1>
+<p id="sent2">السلام عليكم ورحمة الله وبركاته. اهلا وسهلا ومرحبا بطلاب العلم اينما حللتم واينما ارتحلتم. اهلا وسهلا بوصية رسول الله صلى الله عليه وسلم. وفقنا الله واياكم واوصلنا الله واياكم الى رضاه وذلك هو المطلوب والمقصود. اللهم انت المعبود ورضائك هو مقصودي. الحمد لله الذي هدانا لهذا وما كنا لنهتدي لولا ان هدانا الله. وفقنا الله واياكم لما يحب ويرظى من الخير والقول والعمل وصالح الاعمال والاقوال. مع احاديث رسول الله صلى الله عليه وسلم مع انوار رسول الله صلى الله عليه وسلم حتى نصل الى النبي صلى الله عليه وسلم لابد ان نجعل لنا من حظ الصلاة عليه نصيبا. فلابد اضعف الايمان ان نجعل النبي صلى الله عليه وسلم يسلم علينا يوميا. اكثر من مائة مرة هذا اضعف الايمان. نصلي على النبي صلى الله عليه وسلم صباحا ومئة مساء حتى يتعلق يتعلق بالنبي صلى الله عليه وسلم. والصالحون يقولون اظعف الايمان خمس مئة اه من ليس له شيخ فالصلاة على النبي صلى الله عليه وسلم له شيخ تريد ان تكون موصولا بالنبي صلى الله عليه وسلم؟ فادم الصلاة على الحبيب صلى الله عليه وسلم شيئا فشيئا يتعلق القلب بالنبي صلى الله عليه وسلم نقرأ في احاديثه ونقرأ في سيرته ونقرأ في شمائله شيئا فشيئا حتى يتأثر القلب حتى الان القلب قلوبنا متأثرة بالدنيا متأثرة بالمال متأثرة بالاعمال متأثرة بفلان وزيد وعم لا نريد هذا القلب هو يتأثر. نريد ان يتأثر بقال الله وقال رسوله صلى الله عليه وسلم نريد ان نجعل في محبة في قلوبنا لمحبة النبي صلى الله عليه وسلم لنا نصيبا. اللهم يا واصل المنقطعين اوصلنا اليك. الحديث المعنعن وهو رقم البيت. اه ثلاث عشر قال هنا الناظم معنعن كعن سعيد عن كرم. ما هو الحديث المعنعن؟ كلمة المعنعن اي كل راوي يقول عن فلان عن فلان ما يقولش اخبرنا او حدثنا لا العنعنة. نعم آآ هو الحديث الذي يقال في سند فلان عن فلان دون آآ ان يبين الاخبار والتسمية التسمية. يعني صفة الطلاق ما يبينهاش. هادي اسمو الحديث المعنن. وهنالك الحديث المؤنن يقول اخبرنا فلان ان فلان ان فلان ان فلان لا يقول اخبرنا ولا يقول حدثنا يقول ان فلان ان فلان. او عن فلان عن فلان فهذا هو الحديث المعنن. قال معنعر ما رواه بلفظ عن دون بيان للتحديث او الاخبار او السماع. كما اشار اليه بقولك عن سعيد عن كرم. فاستغنى بالمثال عن الحد اي عن التعريف. واختلف في حكم الاسناد المعنعن. يعني لو القينا سند من الاحاديث فيه عنعنة. ولم يصرح بالاحاديث اي شنو هو حكمه؟ هل هو متصل او غير متصل؟ هل هو توافرت فيه شرط من شروط الاتصال؟ شرط من شروط الصحة اللي هو الاتصال. فقال الذي صححه جمهور المحدثين وغيرهم انه من المتصل بشرط. المعنعن متصل بشرط. سلامة معنعنه من التدليس. شناهو التدليس هدايا هدايا اسمو ثم حديث باش نجيو اليه اسمه الحديث المدلس. قل لي اشنو هو هذه المدلس؟ يا اخي محدثين ويدلسوا لا. يقول اخبرنا رجل ولم يسمي باسمه لانه يخاف ان يسمي باسم الناس لا تأخذ عنه. فيقول عن فلان فيحذف ويأتي باسم اخر يدلس على الناس حتى يظن الناس انه ليس الشيخ الذي في اذهانهم. هادي عملية التدليس. قال معنعنه الذي من التدليس ويشترط ثبوت ملاقاة عمن عنه. عن من روى عنه بالعنعنة يعني يشترط اللي انا قلت اه اه عن كرم لابد سعيد هو قابل كرم. لابد الملاقاة على ما ذهب اليه البخاري والشيخ ابن المدين وغيرهما من ائمة الحديث ومسلم لم يشترط قلنا نحن المقابلة بل اكتفى بالمعاصرة. بل اكتفى بثبوت كونهما في عصر واحد وان لم يثبت في خبر قط انهما اجتمعا. او تشافه. لكن قال ابن الصلاح فيما قاله مسلم نظر اي لانهم كثير ما يرسلون عمن عاصروه ولم يلقوه. فاشترط الوقيم لتحمل العنعنة السماع. واشترط ابن السمعان طول الصحبة بينهما. يعني انا مش مخبر اه منقول عن فلان عن فلان لابد طول الصحبة. وابو عمرو الداني كونه معروفا بالرواية عنه والقابس انه يدركه ادراكا بينا. ما دام لم تصرح بالسماع لم تصرح به حدثنا لم تصرح باخبارنا. وبالتالي لابد حتى نقبل عنك نقبل من عندك الحديث المعنعن ويكون في آآ في سجل الاحاديث الصحيحة لابد ان يكون سلامة معنعينه من التدليس وان يكون آآ ذلك قد ادرك يعني واجتمع منه وقابله. وقيل اقول اخر المعنعنة من المرسل والمنقطع ان لم يكن راويه مدلسا حتى يظهر اتصاله بمجيئه من طريق اخر او انه هناك قول اخر لابد اه هذاك المعنعن مش صحيح حتى نلقاو طريق يصح لنا العنعنة ويبين لنا انه سمع. لان عن لا تشعر بشيء من انواع التحمل. اي من تحمل الحديث. قال النووي وهذا هو مردود باجماع السلف. يعني العنعنة رأي مقبولة لكن بشرط ان يكون المعنن غير مدلس هذا هو الصحيح عند الجمهور المحدثين. فائدتان قال الحافظ ابن حجر رحمه الله قد ترد عن ولا يراد بها بيان حكم الاتصال او الانقطاع. هيه. بل ذكر قصة سواء ادركها ام لا بتقدير محروف. اي عن قصة فلان او عن شأن فلان. مثال يعني هو حب يبين لك ابن حجر قد يرد عن ولا يراد بها الاتصال او السماع وانما يراد عن فلان اي عن قصة فما شيء محذوف. قال مثال ما رواه ابن ابي خيثمة في تاريخه عن ابيه قال حدثنا ابو بكر بن عياش قال حدثنا ابو اسحاق. عن ابي الاحوص يعني اسحاق يقول عن ابي الاحوص وبين قوسين يعني الاحوص لم يقابل اسحاق لكن اكيد سمع عن قصة ابن الاحوس. انه خرج. عليه خوارج فقط باهي كيفاش الأحوص مادام قتلوه وخرجوا شكون حثو اي يعني ابي اسحاق اي سمع قصة آآ ابي الاحوص اللي هي كانت مشهورة ومنتشرة. وقال عن ابي الاحوس لم يقصد عن ابي هنا انه سمع من ابي الاحوس لانه خرج علي الخوارش وقاتلو كيفاش بعدما قاتلوه هو خبرو فلم يرد ابو اسحاق بقوله عن ابي الاحز انه اخبره بذلك وان كان قد لقي وسمع منه لانه يستحيل ان يكون اخبره بعد قتله. وانما اراد نقل ذلك بتقدير مضاف محذوف كما تقر. اي عن قصة ابي الاحد. اه الاحوص. الفائدة الثانية ذهب جمهور العلماء ومنهم ما لك كما حاكاه ابن آآ وكما حاكاه في التمهيد عنهم. الى التسوية بين الرواية بالعنعنة وبين الرواية بلفظ ان. يعني بين من كما اللي يروي عن ان عن فلان عن فلان عن او ان فلان ان فلان هذه بالتسوية كيما رواية العنعنة او رواية الاناء. ان فلان قال كذا ولا اعتبار بالحروف والالفاظ انما هو باللقاء والمجالسة والسماع والمشادة مع السلامة من التدليس. وقال البرديجي انه محمول يعني على محمول على الانقطاع حتى يتبين السماع في ذلك الخبر بعينه من جهة اخرى. هذا يقيلة البرزخية. قال ابن عبد البر ولا معنى لهذا لاجماعهم على ان الاسناد هو المتصل بالصحابي سواء قال فيه قال او ان او عن او سمعت. ومن ومن ثم قال العراقي الصواب ان من ادرك ما رواه من قصة وان لم يعلم انه شهدها بشرط السلامة من التديس زي ما يقولوا. العرعنة مقبولة بشرط السلام من التدليس. يحكم لحديثه بالوصل سواء رواه بقول قال او عن او ان او بذكر اه او فعل او نحو. ومن لم يدرك ذلك صحابيا كان او التابعين فهو مرسل صحابي او تابع او منقطع ان لم يسنده لمن رواه. يعني يسمى العنانة منقطعة اذا لم يسند الى من رواها. والا اذا لم يكن اه كذلك والا فمتصل سواء رواه بعن او غيرها. فهذه قاعدة يعمل بها. هذه القاعدة يعمل بها اللي هي من ادرك ما رواه من قصة. ادركت قصة ولم يعلم انه ولكن ما شاهدتهاش. لو بشرط انا ليس مدلس. لكن رويت هذه القصة ان ادركت هذه القصة لم اشاهدها. مع السلامة من التدريس يحكم بالوصل. سوى قلت ان او عن او غير ذلك به. ومن لم يدرك ان لم ادرك سواء كان صحابي او التابعي آآ الصحابي يكون حديثه يقول والله في غزوة النبي صلى الله عليه وسلم في بدر وهو لم يحضر بدر. اه اكيد سمعها من صحابي اخر فهو لديه اسمه مرسل. او تابعي يكون مقطوع. ولم يسنده لمن رواه. والا فمتصل رواه بعن او غيره فهذه قاعدة يعمل بها. اسأل الله سبحانه وتعالى ان يعلمنا ما ينفعنا ويزدنا علما انه على ذلك قدير. وبالاجابة جدير. يعني انا الحكم الان الخلاصة. ما هو الحديث المعاناة؟ هو الحديث الذي رواه كل راو عن من فوقه بلفظ عن او ان. ما هو حكم قلنا نحن حكم الاتصال بشرط سلامة معنعنعنه من التدليس. اسأل الله ان يوفقنا ويعلمنا ما ينفعنا انه على ذلك قدير بالاجابة جدير. والسلام عليكم ورحمة الله وبركاته.</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>

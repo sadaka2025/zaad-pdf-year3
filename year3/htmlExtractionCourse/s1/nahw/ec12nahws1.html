@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>الدرس الثاني عشر مادة النحو</title>
+<style>
+  body {
+    font-family: 'Arabic Typesetting', 'Noto Naskh Arabic', serif;
+    font-size: 22px;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: justify;
+    margin: auto;
+    max-width: 900px;
+    padding: 2rem;
+    background: linear-gradient(120deg, #f8fff5, #e8ffe0);
+    color: #111;
+  }
+  h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #145a00;
+    text-shadow: 0 0 8px #a8ff8a;
+  }
+  p { margin: 1rem 0; text-align: justify; }
+  .container { text-align: center; margin-bottom: 1.5rem; }
+  .button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #145a00;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 5px;
+    transition: all 0.3s ease;
+  }
+  .button:hover { background: #4bd61e; transform: scale(1.05); }
+  .button:disabled {
+    background: #ccc !important;
+    cursor: not-allowed !important;
+    opacity: 0.8;
+  }
+  .share-buttons {
+    display: flex; justify-content: center; flex-wrap: wrap;
+    gap: 10px; margin-top: 10px;
+  }
+  .share-buttons button {
+    background: #e6f8e6; border: none; border-radius: 6px;
+    padding: 8px 16px; cursor: pointer; font-size: 15px;
+    transition: background-color 0.3s ease;
+  }
+  .share-buttons button:hover { background: #c8f5c8; }
+  #clockDate {
+    text-align: center; margin: 1rem 0; color: #333; font-weight: bold;
+  }
+  .search-container { text-align: center; margin: 1rem 0 2rem; }
+  #searchBox {
+    padding: 10px; font-size: 16px; width: 70%; max-width: 500px;
+    border: 2px solid #4bd61e; border-radius: 6px; text-align: right;
+  }
+  #clearSearch {
+    padding: 10px 20px; margin-left: 10px; font-size: 16px;
+    background-color: #ff4d4d; color: white; border-radius: 6px;
+    border: none; cursor: pointer;
+  }
+  #clearSearch:hover { background-color: #ff0000; }
+  #searchResults {
+    margin-top: 1rem; background: #f7fff5; border: 1px solid #aaf5aa;
+    border-radius: 6px; padding: 10px; display: none; max-height: 250px;
+    overflow-y: auto;
+  }
+  .result-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #c8f5c8; }
+  .result-item:hover { background-color: #e0ffe0; }
+  mark { background-color: yellow; }
+</style>
+</head>
+<body>
+  <div id="clockDate"></div>
+  <div class="container"><a href="https://cdn.jsdelivr.net/gh/sadaka2025/zaad-pdf-year3@main/year3/htmlExtractionCourse/s1/nahw/ec12nahws1.pdf" target="_blank" rel="noopener noreferrer"><button class="button">📄 Télécharger le PDF</button></a>
+      <div class="share-buttons">
+        <button onclick="window.print()">🖨️ Imprimer</button>
+        <button onclick="window.open('https://t.me/share/url?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">📨 Telegram</button>
+        <button onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(window.location.href))">📘 Facebook</button>
+        <button onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(window.location.href)+'&text='+encodeURIComponent(document.title))">🐦 Twitter</button>
+        <button onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(document.title+' '+window.location.href))">💬 WhatsApp</button>
+        <button onclick="window.open('mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(window.location.href))">📧 Email</button>
+      </div></div>
+  
+      <div class="search-container">
+        <input id="searchBox" type="text" placeholder="🔍 بحث في النص الكامل...">
+        <button id="clearSearch" class="button">مسح</button>
+        <div id="searchResults"></div>
+      </div><h1 id="sent1">الدرس الثاني عشر مادة النحو</h1>
+<p id="sent2">بسم الله الرحمن الرحيم. الحمد لله رب العالمين. وافضل الصلاة واتم التسليم على سيدنا محمد محمد وعلى اله واصحابه اجمعين. اللهم لا سهل الا ما جعلته سهلا. وانت تجعل الحزن اذا شئت سهلا سهلا يا رب العالمين. صل يا رب وسلم وبارك وزد وعظم. سيدنا محمدا وعلى اله واصحابه اجمعين. اما بعد ايها الاخوة الطلاب ايتها الاخوات الطالبات لا زلن في بياني وشرح باب البدل. قلنا ان ابن الروح في متنه لما تكلم عن البدل قال البدل قال اذا ابدل اسم من اسم. او فعل من فعل. ما الجواب تبعه في في جميع اعرابه وهو على اربعة اقسام. لو يتفضل يتكرم علينا. استاذنا الشيخ عبده السميع الله يبارك فيكم. بسم الله الرحمن الرحيم. والصلاة والسلام على سيدنا محمد وعلى اله وصحبه اجمعين. اجمعين يا رب. يقول المصنف رحمه الله ونفعنا الله بعلومه وعلوم شيخنا. وعلومكم يا سيدي. انواع البدل قال وهو على اربعة اقسام. بدل الشيء من الشيء. وبدل البعض من الكل. وبدل الاشتمال وبدل الغلط نحو قولك قام زيد اخوك واكلت الرغيف ثلثه. ونفعني زيد علمه. ورأيت زيدا الفرس. اردت ان تقول الفرس فغلطت فابدلت زيدا منه. نعم حبيت انت تقول الفرس. لكن اخطأت بدل ان تقول الفرس قلت زيدا ركبت زيدا الفرسة. هاي الغلط بدل الغلط تقول نعم اردت ان تقول الفرس فغلطت فابدلت زيدا منه من الفرس. يقول لك والله ركبت زيت الفرس قصدي. الفرس هذا اسمه بدل غلط. نعم. بارك الله فيك. طيب ايها الاخوة الكرام نذهب الى شرح شيخنا محمد محي الدين عبدالحميد. رحمة الله تعالى عليه. والله هذا الشيخ المبارك الشيخ محمد محيي الدين عبدالحميد خدم علم النحو خدمة مباركة. بحيث ما في كتاب كتبه علماؤنا وسلفنا الصالح في علم النحو الا وتدخل وقام بالشرح سواء كان كتاب ابن عقيل شوف تلقاها تحقيق محمد محيي الدين عبدالحميد كتاب قطر الندى وبل الصدى لابن هشام تحقيق محمد محي الدين عبدالحميد. كتاب شذور الذهب. تحقيق محمد محي الدين عبدالحميد. كتاب اوضح المسالك نعم في شرح الفية ابن ما لك تحقيق محمد محيي الدين عبدالحميد. شوفوا قديش خدم هذه الكتب وهذه الكتب من الاهمية بمكان. اذا لطالب العلم ان يدرسها. يقول قائل طالب العلم خلاص اني قريت الاجرومية. ان حسين الفاعل مرفوع. والمفعول به منصوب. والفعل اما ان يكون ماض او مضارع او امر. وحروف الجر والنواسخ والمنصوبات خلاص انتهينا. هذا هو النحو. اقول له لا والله ما انتهينا. ليش؟ لانه النحو بعد ما تأخذ هذه القواعد اولا لابد لك من ان تؤكدها وان تتمكن منها وان لن ان لا تنساها. ابدا تبقى معك بحيث اذا تكلمت افصحت ولا تقع في اللحن يعني في الغلط. ثانيا هنالك علوم اخرى مرتبطة بعلم النحو. ما هي هذه الالو؟ هنالك مذاهب في علم النحو. يجب عليك ان تكون مطلع عليها لان من وجوه المعرب ان يقول وان يعرف وان يذكر وجوه الاعراب ان كان يعني هنالك اوجه في اعراب كلمة ما. نعم ان تقول يجوز فيها ان تكون كذا. ويجوز ان تكون كذا كقولك مثلا اكلت السمكة حتى رأسها. اكلت السمكة حتى رأسي. اكلت السمكة حتى رأسها. شايف؟ جاية بالتثليث فهنالك مذاهب. مذاهب في مثلا الخوض في ما ما هل هي تعمل عمل ليس؟ ان تعمل عمل ان هذا ذكره السادة علماء النحو في كتبهم يجب ان تدرس وان تتطلع اكثر فاكثر في كتب علماء النحو. من اجل ان تتمكن في هذا العلم تمكينا امكن. نعم ايها الاخوة. طيب قال انواع البدل. قال واقول البدل على اربعة انواع. النوع الاول بدل الكل من الكل. ويسمى البدل المطابق. وضابطه يعني تعريفه. ان يكون البدل عين المبدل منه نحو زارني محمد عمك. هذا اسمه بدل الكل من الكل. لما تقول عمك المقصود به محمد من محمد؟ عمك بمجرد ان يقول عمك خرج محمد خالك مثلا خرج محمد جدك. خاصة يعني تتكرر الاسماء. يقول اسميه محمد على اسم ابي. نعم او اسميه محمد على اسم جدي. فلما تقول حضر محمد عمك ها خرج محمد ابنك. فلذلك هذا اسمه بدل ها عين المبدل منه. عين المبدل منه نعم. فزارني ما اعراب زارني؟ فعل ماض مبني على الفتحة الظاهرة على اخره. والنون للوقاية والياء ضمير متصل مبني على السكون في محل نصب مفعول به. ومحمد فاعل مرفوع وعلامة رفعه الضمة الظاهرة على اخره بدل من محمد مرفوع. لانه البدل يتبع المبدل منه. مرفوع وعلامة رفعه الضمة الظاهرة على اخره وهو مضاف وكاف. الكاف ضمير متصل مبني على الفتح في محل نصب مضاف اليه. حضر اوزارني محمد عمك. هذا البدل ماذا نسميه؟ بدل الكل من الكل. بدل الكل من الكل. النوع الثاني بدل البعض من الكل. وضابطه يعني تعريفه ان يكون البدل جزءا من المبدل منه. سواء اكان اقل من الباقي ام مساويا له؟ ام اكثر منه؟ نحو حافظة القرآن ثلثا. حفظت القرآن ثلثه. فحفظت فعل ماضي مبني على الفتح. وسكن لاتصاله بتاء الفاعل وتو ضمير متصل مبني على الضم في محل رفع فاعل. حفظت القرآن. القرآن مفعول به منصوب وعلامة نصبه الفتحة الظاهرة على اخره ثلثه. فثلثه بدل من القرآن القرآن بذلوا نعم اه هذا البدل منصوب من المبدل منه منصوب وعلامة نصبه الفتحة الظاهرة على اخره. وهو بدل نعم بدل البعض من الكل القرآن كله لكن انت ما قلت كله كله قلت ثلثاه. فثلثه بدل بدل البعض من الكل. منصوب بدلوا بعض من الكل منصوب وعلامة نصبه. الفتحة الظاهرة على اخره وهو مضاف وهو ضمير متصل مبني على الضم في محل جر مضاف اليه او للتخييل يعني تقول نصفه ايضا بدل بعض من الكل منصوب وعلامة نصبه الفتحة الظاهرة على اخره وهو مضاف. وهو ضمير متصل مبني على الضم في محل جر مضاف اليه او للتخيير ثلثيه. ثلثيه بدلوا البعض من الكل. منصوب وعلامة نصبه الفتحة الظاهرة على اخره والياء نعم ثلثي نعم مع الهاء ضمير متصل مبني على الكسر في محل جر نعم مضاف اليه. نعم. قال ويجب في هذا النوع ان يضاف الى ضمير عائد الى المبدل منه كما رأيت. يعني لابد من الظمير يكون الظمير مناسب له. القرآن تقول ثلثه اه في مثال اه اه النوع الاول اللي هو اه زارني محمد نعم تقول عمك هو يعني هذا معنى ان يضاف الى ضمير عائدا الى المبدل منه. نعم. كما مر معنا النوع الثالث بدل الاشتمال. بدل الاشتمال. وضابطه يعني اجتماع الكل يعني. ضابطه ان يكون من بين البدل والمبدل منه ارتباط بغير الكلية بغير الكلية والجزئية. ويجب فيه اضافة البدل الى ضمير عائد الى المبدل منه ايضا. نحو اعجبتني جارية حديثها اه هذا اسمه بدل اشتمال. ان يكون بين البدل والمبدل منه ارتباط بغير الكلية والجزئية بغير الكلية والجزئية. ويجب فيه اضافة البدل الى ضمير عائد الى المبدل منه ايضا. نحو اعجبتني الجارية حديثها. فاعجبتني فعل ماض مبني على الفتحة الظاهرة على اخره. والتاء تاء التأنيث الساكنة لا محل لها من الاعراب. والنون للوقاية. والياء ضمير متصل مبني على السكون في محل نصب مفعول به. به فاعل مرفوع وعلامة رفعه الضمة الظاهرة على اخره. حديثها نقول بدا الاشتمال. مرفوع وعلامة رفعه الضمة الظاهرة على اخره. وهو مضاف وهاء ضمير متصل مبني على السكون. مبني على السكون في محل جر مضاف اليه. فهنا جاء اتصل به ضمير التأنيث لان البدل المبدل منه مؤنثا الجارية. فلا يجوز ان تقول حديثه او حديثهما او حديثهم حديثها. كذلك قال نفعني الاستاذ حسن اخلاقه. نفعني فعل ماضي مبني على الفتحة الظاهرة على اخره والنون للوقاية. والياء ضمير متصل مبني على السكون في محل نصب مفعول به نفعني. نعم. فاعل مرفوع وعلامة رفعه الضمة الظاهرة على اخره حسن بدل اشتمال مرفوع وعلامة رفعه الضمة الظاهرة على اخره هنا ارتبط بغير الكلية والجزئية. نعم. حسن آآ بدل من الاستاذ بدل الاشتمال مرفوع وعلامة رفعه الضمة الظاهرة على اخره وهو مضاف. واخلاقي. مضاف اليه مجرور وعلامة جره الكسرة الظاهرة على اخره. وهي ضمير متصل مبني على كسر في محل جر مضاف اليه. هذا النوع الثالث بدل الاشتمال. النوع الرابع بدل الغلط وهذا النوع على ثلاثة ادرب. بدل الغلط بدل البداء وبدل النسيان وبدل الغلط بدل البدائل وضابطه ان تقصد شيئا فتقوله ثم يظهر لك ان غيره افضل منه فتعدل عنه. يعني تبطل منه. وذلك كما لو قلت الجارية بدر. ثم قلت بعد ذلك شمس. يعني ليست بدرا انما هي شمس. فهذا اسمه بدل البداء. يعني بدأت بالكلام ثم اضربت عن الكلام الاول بالكلام الاخير. نعم. تقول هذه الجارية بدر شمس بل شمس يعني. هذه الجارية شمس فهذه هاء للتنبيه ذه اسم اشارة اسم اشارة مبني على الكسر في محل رفع مبتدأ. الجارية هذه الجارية ماذا اعراب الجالية؟ هذه الجارية مبتدأ ثان مرفوع وعلامة رفعه الضمة الظاهرة على اخره. هذه اسم اشارة الجارية مبتدأ بدر خبر. خبر وهو وهو عبارة عن بدل بدل البدء ثم تقول ها شمس فشمس هو بدل البدء. شمس بدل البدى مرفوع. وعلامة رفعه الضمة الظاهرة على اخره. نعم. النوع الثاني من من النوع الرابع اللي هو بدل الغلط اللي هو بدل النسيان نعم بدل الغلط قلنا على ثلاثة اقسام. بداء ونسيان وغلط. نعم. والنسيان ضابطه ان تبني كلامك في الاول على ظن. ثم تعلم خطأه فتعدل عنه كما لو رأيت شبحا من بعيد فظننته انسانا فقلت رأيت انسانا ثم قرب منك فوجدته فرسا. فقلت فرسا. نعم. هذا اسمه بدل النسيان. رأيت فعل وفاعل. رأيت فعل وفاعل يعني فعل ماض مبني على السكون الظاهر على اخره وتو ضمير متصل مبني على الضم في محل رفع فاعل انسانا. مفعول به منصوب وعلامة نصبه الفتحة الظاهرة على اخره. وفرسا بدل من انسان. بدل النسيان. نعم بدل النسيان منصوب وعلامة نصبه الفتحة الظاهرة على اخره. النوع الثالث من من بدل الغلط اللي هو بدل الغلط وضابطه ان تريد كلاما فيسبق لسانك الى وغيره وبعد النطق تعدل الى ما رأيت اردت اولا. نحو رأيت محمدا الفرسة نعم فرأيت فعل وفاعل رأى فعل ماض مبني على السكون الظاهر على اخره ضمير متصل مبني على الضم في محل رفع فاعل. محمدا. مفعول به منصوب وعلامة نصبه. الفتحة الظاهرة على اخره. الفرسة بدل من محمد بدل الغلط. منسوب وعلامة نصبه الظاهرة على اخره. نعم. ثم بعد ذلك يذكر الشيخ محمد محيي الدين عبدالحميد تمرينات مجموعة من التمرينات من اجل ان يتمكن طالب العلم من فهم هذا الدرس وحري بطالب العلم ان يحل هذه التمارين. نعم. واليكم ايها الطلبة الكرام. تشجير انواع البدل بهذه الطريقة. يعني حري بطالب العلم يشجرها في كراسه المرة تلو الاخرى من اجل ان يتمكن منها تبقى في ذاكرته حتى لا ينسى اه موضوع موضوع الدرس وهو درس البدل. وبالله التوفيق. والحمدلله الذي بنعمته تتم الصالحات. والسلام عليكم ورحمة الله تعالى على</p>
+
+<script>
+const clockDate = document.getElementById('clockDate');
+function updateClock() {
+  const now = new Date();
+  clockDate.textContent = now.toLocaleTimeString() + " | " + now.toLocaleDateString();
+}
+setInterval(updateClock, 1000); updateClock();
+
+const searchBox = document.getElementById('searchBox');
+const searchResults = document.getElementById('searchResults');
+const clearButton = document.getElementById('clearSearch');
+const paragraphs = Array.from(document.querySelectorAll('p'));
+
+let globalId = 1;
+
+paragraphs.forEach(p => {
+  const sentences = p.textContent.split(/([.!؟?!])\s+/);
+  if (sentences.length > 1) {
+    p.innerHTML = '';
+    for (let i = 0; i < sentences.length; i += 2) {
+      const sentence = (sentences[i] + (sentences[i + 1] || '')).trim();
+      if (sentence) {
+        const span = document.createElement('span');
+        span.textContent = sentence;
+        span.id = 'sent' + globalId++;
+        p.appendChild(span);
+        p.appendChild(document.createTextNode(' '));
+      }
+    }
+  } else {
+    if (!p.id) p.id = 'sent' + globalId++;
+  }
+});
+
+function updateSearch() {
+  const query = searchBox.value.trim();
+  if (query === '') {
+    searchResults.style.display = 'none';
+    paragraphs.forEach(p => Array.from(p.children).forEach(span => span.innerHTML = span.textContent));
+    return;
+  }
+
+  let matches = 0;
+  let resultsHTML = '';
+  paragraphs.forEach(p => {
+    Array.from(p.children).forEach(span => {
+      const text = span.textContent;
+      const regex = new RegExp(query, 'gi');
+      if (text.match(regex)) {
+        span.innerHTML = text.replace(regex, m => '<mark>' + m + '</mark>');
+        matches++;
+        resultsHTML += '<div class="result-item" onclick="const el=document.getElementById(\'' + span.id + '\'); el.scrollIntoView({behavior: \'smooth\', block: \'center\'}); el.style.backgroundColor=\'#ffff99\'; setTimeout(()=>{el.style.backgroundColor=\'transparent\';},1500);">' + text + '</div>';
+      } else {
+        span.innerHTML = text;
+      }
+    });
+  });
+
+  searchResults.innerHTML = matches > 0
+    ? '🔍 عدد النتائج: ' + matches + '<br>' + resultsHTML
+    : '❌ لا توجد نتائج مطابقة.';
+  searchResults.style.display = 'block';
+}
+
+searchBox?.addEventListener('input', updateSearch);
+clearButton?.addEventListener('click', () => { if (searchBox) searchBox.value = ''; updateSearch(); });
+</script>
+
+</body></html>
